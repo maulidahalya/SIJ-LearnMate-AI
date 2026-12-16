@@ -1,0 +1,46 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, type-check, and editor caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+
+# Local environment variables and Streamlit secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local textbook corpus and extracted content
+sources/*.pdf
+data/knowledge_base.json
+data/knowledge_backup*.json
+assets/book_images/
+assets/library_covers/
+
+# Local user state, logs, backups, and generated evaluations
+data/*.db
+data/*backup*
+data/question_bank_checkpoint.json
+logs/
+*.log
+evaluation/
+
+# Machine-specific launch notes and environment snapshots
+STABLE_VERSION.txt
+LAPORAN_KUMPULAN.txt
+requirements_environment.txt
+
+# OS noise
+.DS_Store
+Thumbs.db

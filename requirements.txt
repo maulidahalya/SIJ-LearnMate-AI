@@ -1,0 +1,8 @@
+altair
+numpy
+pandas
+pymupdf
+rank-bm25
+requests
+streamlit
+streamlit-option-menu
